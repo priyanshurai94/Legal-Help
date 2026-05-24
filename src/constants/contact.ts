@@ -1,0 +1,3 @@
+export const WHATSAPP_NUMBER = "919304257312";
+export const PHONE_DISPLAY = "+91 93042 57312";
+export const PHONE_TEL = "+919304257312";
