@@ -104,14 +104,14 @@ export function Footer() {
                   <span className="flex h-9 w-9 shrink-0 items-center justify-center rounded-lg bg-white/5 ring-1 ring-white/10 transition-colors group-hover:bg-white/10">
                     <Mail className="h-4 w-4" />
                   </span>
-                  support@legalhelp.in
+                  raipriyanshu94@gmail.com
                 </a>
               </li>
               <li className="flex items-start gap-3 text-sm text-navy-200">
                 <span className="flex h-9 w-9 shrink-0 items-center justify-center rounded-lg bg-white/5 ring-1 ring-white/10">
                   <MapPin className="h-4 w-4" />
                 </span>
-                <span>District Legal Help Center, Main Road</span>
+                <span>Vill:-Kusumahi, PS:-Tarari, Dis:-Ara</span>
               </li>
             </ul>
           </div>

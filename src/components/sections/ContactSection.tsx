@@ -31,8 +31,8 @@ const ISSUE_TYPES = [
 const contactInfo = [
   {
     icon: MapPin,
-    title: "District Office",
-    detail: "District Legal Help Center — visit by appointment",
+    title: "Address",
+    detail: "Vill:-Kusumahi, PS:-Tarari, Dis:-Ara — visit by appointment",
   },
   {
     icon: Phone,
